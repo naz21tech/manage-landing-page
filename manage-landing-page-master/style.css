@@ -1,0 +1,199 @@
+body{
+    background-image: url(images/bg-tablet-pattern.svg);
+    background-repeat: no-repeat;
+    background-position-x: 1100px;
+    background-position-y: -300px;
+}
+.navBar{
+    display: flex;
+    justify-content: space-between;
+  
+    padding-top: 30px;
+    width: 100%;
+}
+button{
+    border-radius: 200px;
+    height: 40px;
+    width: 90px;
+    background-color: hsl(12, 88%, 59%);
+    border-style: none;
+}
+ul{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6%;
+  width: 50%;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+li{
+    list-style: none;
+}
+.first{
+    display: flex;
+ justify-content: space-between;
+}
+.btn-1{
+    margin-top: 15px;
+}
+.btn{
+    margin-right: 80px;
+}
+
+.bring{
+    width: 40%;
+    margin-left: 190px;
+    
+}
+.images{
+width: 50%;
+}
+.bring h1{
+    font-size: 47px;
+}
+.images img{
+    height: 480px;
+    width: 520px;
+}
+.container{
+    width: 100%;
+    
+}
+.navBar img{
+    width: 100px;
+}
+.second{
+    display: flex;
+    justify-content: space-between;
+    background-image: url(images/bg-tablet-pattern.svg);
+    background-repeat: no-repeat;
+    background-size: 800px;
+    background-position-x: -300px;
+    background-position-y: 260px;
+}
+.flex{
+    display: flex;
+}
+.manage{
+    width: 40%;
+    margin-left: 190px;
+}
+.middle{
+    width: 40%;
+
+}
+.manage h1{
+    font-size: 47px;
+
+}
+.quote{
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    font-size: 20px;
+}
+.three{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;     
+}
+
+.name img{
+    margin-left: 90px;
+   
+}
+.btn-2{
+    display: flex;
+    justify-content: center;
+}
+.four{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 120px;
+    background-color: hsl(12, 88%, 59%) ;
+    background-image: url(images/bg-simplify-section-desktop.svg);
+    color: white;
+    margin-top: 80px;
+   
+    
+}
+.btn-4 button{
+    background-color: white;
+    margin-top: 20px;
+    color: hsl(12, 88%, 59%);
+}
+footer{
+    background-color:  hsl(233, 12%, 13%);
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    padding-top: 70px;
+    width: 100%;
+    
+}
+input{
+    height: 30px;
+    width: 190px;
+    border-radius: 20px;
+    margin-right: 10px;
+    border: none;
+}
+.links a{
+    color: white;
+}
+.logo{
+    margin-left: 190px;
+    margin-top: 20px;
+}
+@media all and (max-width: 480px) {
+
+body{
+    margin: auto;
+    width: 80%;
+}
+.nav-menu{
+    background-color: white;
+    position: absolute;
+    flex-direction: column;
+    width: 100%;
+    height: 50vh;
+    justify-content: center;
+    margin-top: -930px;
+    transition: all 0.5s ease;
+    box-shadow: 0 8px 16px 0 rgba(85, 85, 85, 0.2);
+}
+.mobile-menu{
+    margin: 0px;
+}
+.btn{
+    display: none;
+}
+.navBar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: baseline;
+    padding-top: 30px;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 5%;
+    margin-right: 210px;
+}
+.seccond{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.images{
+    height: 400px;
+    width: 400px;
+}   
+
+ }
